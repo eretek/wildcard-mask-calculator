@@ -1,0 +1,15 @@
+{
+  "name": "wildcard-mask-calculator",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Calculate the wildcard (inverse) mask from a CIDR or subnet mask, test which IP addresses an ACL line matches, including discontiguous wildcards, and get Cisco ACL and OSPF commands.",
+  "license": "SEE LICENSE IN LICENSE",
+  "homepage": "https://network.eretek.com/en/tools/wildcard-mask-calculator",
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node test/run.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
